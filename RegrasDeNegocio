@@ -1,0 +1,82 @@
+RecipeMaster – Regras de Negócio
+
+[1. Módulo: Usuários e Autenticação]
+
+RN01: Um email só pode estar vinculado a uma única conta.
+RN02: A senha do usuário deve ser armazenada de forma criptografada.
+RN03: Usuários não autenticados não podem acessar funcionalidades restritas.
+RN04: Apenas administradores podem acessar funcionalidades administrativas.
+RN05: Um usuário não pode excluir sua conta sem confirmar sua identidade.
+RN06: Após exclusão da conta, os dados devem seguir política de retenção.
+
+--------------------------------------------------
+
+[2. Módulo: Receitas]
+
+RN07: Toda receita deve possuir um autor válido.
+RN08: Apenas o autor ou um administrador pode editar/excluir uma receita.
+RN09: Uma receita deve conter pelo menos um ingrediente e um modo de preparo.
+RN10: Uma receita deve estar vinculada a pelo menos uma categoria.
+RN11: Receitas excluídas não devem aparecer em buscas.
+RN12: O sistema deve impedir publicação de receitas com conteúdo inválido.
+
+--------------------------------------------------
+
+[3. Módulo: Busca e Filtros]
+
+RN13: A busca por nome deve ser insensível a maiúsculas/minúsculas.
+RN14: A busca por ingredientes deve retornar receitas com pelo menos um ingrediente informado.
+RN15: Quando múltiplos ingredientes forem informados, deve existir regra definida (OR ou AND).
+RN16: Filtros aplicados devem ser cumulativos.
+RN17: Resultados devem ser paginados.
+
+--------------------------------------------------
+
+[4. Módulo: Avaliações e Comentários]
+
+RN18: Um usuário pode avaliar uma receita apenas uma vez.
+RN19: Um usuário pode alterar sua avaliação existente.
+RN20: A média de avaliações deve ser recalculada a cada nova avaliação.
+RN21: Comentários devem estar vinculados a um usuário e a uma receita.
+RN22: Usuários só podem editar ou excluir seus próprios comentários.
+RN23: Administradores podem remover qualquer comentário.
+
+--------------------------------------------------
+
+[5. Módulo: Favoritos]
+
+RN24: Um usuário não pode favoritar a mesma receita mais de uma vez.
+RN25: Favoritos devem estar associados a um usuário.
+RN26: A lista de favoritos pode ser pública ou privada.
+RN27: Apenas o dono pode alterar seus favoritos.
+RN28: Receitas removidas do sistema devem ser removidas dos favoritos.
+
+--------------------------------------------------
+
+[6. Módulo: Upload e Imagens]
+
+RN29: Apenas formatos de imagem permitidos podem ser aceitos.
+RN30: Deve existir limite máximo de tamanho por imagem.
+RN31: Cada receita deve ter no mínimo uma imagem (caso definido).
+RN32: Imagens devem estar vinculadas a uma receita válida.
+RN33: Ao excluir uma receita, suas imagens devem ser removidas ou desvinculadas.
+
+--------------------------------------------------
+
+[7. Módulo: Administração]
+
+RN34: Apenas administradores podem acessar o painel administrativo.
+RN35: Administradores podem bloquear ou suspender usuários.
+RN36: Usuários bloqueados não podem autenticar no sistema.
+RN37: Administradores podem remover conteúdos impróprios.
+RN38: Categorias não podem ser excluídas se estiverem vinculadas a receitas.
+
+--------------------------------------------------
+
+[8. Módulo: Integridade e Consistência]
+
+RN39: Todas as entidades devem manter integridade referencial.
+RN40: Operações críticas devem ser transacionais.
+RN41: Dados obrigatórios devem ser validados antes da persistência.
+RN42: O sistema deve evitar duplicidade de registros.
+RN43: Ao excluir um usuário, deve-se definir entre exclusão ou anonimização dos dados.

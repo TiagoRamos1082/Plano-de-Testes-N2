@@ -1,0 +1,63 @@
+# RecipeMaster – Requisitos Funcionais
+
+## 1. Módulo: Autenticação e Conta do Usuário
+- RF01: O sistema deve permitir o cadastro de usuários com nome, email e senha.
+- RF02: O sistema deve garantir a unicidade do email no cadastro.
+- RF03: O sistema deve permitir autenticação via email e senha.
+- RF04: O sistema deve permitir logout do usuário autenticado.
+- RF05: O sistema deve permitir edição de perfil (nome, foto e bio).
+- RF06: O sistema deve permitir exclusão de conta.
+- RF07: O sistema deve diferenciar níveis de acesso (usuário comum e administrador).
+
+## 2. Módulo: Receitas
+- RF09: O sistema deve permitir listar receitas.
+- RF10: O sistema deve permitir visualizar os detalhes de uma receita.
+- RF11: O sistema deve permitir cadastrar novas receitas.
+- RF12: O sistema deve permitir upload de imagens associadas à receita.
+- RF13: O sistema deve permitir editar receitas pelo autor.
+- RF14: O sistema deve permitir excluir receitas pelo autor ou administrador.
+- RF15: O sistema deve armazenar ingredientes, modo de preparo e tempo estimado.
+- RF16: O sistema deve permitir associar receitas a categorias.
+- RF17: O sistema deve registrar o autor da receita.
+
+## 3. Módulo: Busca e Filtros
+- RF18: O sistema deve permitir busca de receitas por nome.
+- RF19: O sistema deve permitir filtrar receitas por categoria.
+- RF20: O sistema deve permitir busca de receitas por ingredientes disponíveis.
+- RF21: O sistema deve permitir combinação de múltiplos filtros.
+
+## 4. Módulo: Avaliações e Comentários
+- RF23: O sistema deve permitir que usuários avaliem receitas com likes.
+- RF24: O sistema deve permitir comentários em receitas.
+- RF25: O sistema deve permitir edição de comentários pelo autor.
+- RF26: O sistema deve permitir exclusão de comentários pelo autor ou administrador.
+- RF28: O sistema deve restringir uma única curtida por usuário por receita.
+
+## 5. Módulo: Favoritos
+- RF29: O sistema deve permitir favoritar receitas.
+- RF30: O sistema deve permitir remover receitas dos favoritos.
+- RF32: O sistema deve permitir adicionar receitas às listas.
+- RF33: O sistema deve permitir remover receitas das listas.
+- RF34: O sistema deve permitir definir aba de favoritos como público ou privado.
+- RF35: O sistema deve impedir duplicidade de receitas em favoritos.
+
+## 6. Módulo: Upload e Gerenciamento de Conteúdo
+- RF36: O sistema deve permitir upload de imagens para receitas.
+- RF37: O sistema deve validar formato e tamanho das imagens enviadas.
+- RF38: O sistema deve armazenar imagens em sistema de arquivos ou serviço externo.
+- RF39: O sistema deve permitir ao usuário visualizar suas próprias receitas.
+
+## 7. Módulo: Administração
+- RF40: O sistema deve permitir autenticação de administradores.
+- RF41: O sistema deve disponibilizar um dashboard administrativo.
+- RF42: O sistema deve permitir gerenciamento de usuários.
+- RF43: O sistema deve permitir moderação de conteúdos.
+- RF44: O sistema deve permitir criação, edição e exclusão de categorias.
+- RF45: O sistema deve permitir bloqueio ou suspensão de usuários.
+
+## 8. Módulo: Regras de Negócio e Integridade
+- RF50: O sistema deve garantir que apenas usuários autenticados realizem ações restritas.
+- RF51: O sistema deve registrar autoria de receitas, comentários e avaliações.
+- RF52: O sistema deve manter integridade referencial ao excluir usuários.
+- RF53: O sistema deve impedir duplicidade de registros de favoritos.
+- RF54: O sistema deve validar dados obrigatórios antes de persistência.
